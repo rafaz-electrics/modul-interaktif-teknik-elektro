@@ -74,7 +74,7 @@ Penomoran mengikuti urutan itu. Modul 07 paling akhir karena memakai konsep dari
 
 ### Opsi 2: Jalankan di komputer sendiri
 ```bash
-git clone https://github.com/USERNAME/modul-interaktif-teknik-elektro.git
+git clone https://github.com/rafaz-electrics/modul-interaktif-teknik-elektro.git
 cd modul-interaktif-teknik-elektro
 pip install -r requirements.txt
 jupyter lab
@@ -109,6 +109,6 @@ Dirilis di bawah lisensi **MIT**. Lihat berkas [LICENSE](LICENSE). Kamu bebas me
 
 ## ✍️ Penyusun
 
-**[Nama Penyusun]**
+**Rafaz**
 
 Kalau modul ini membantumu, beri ⭐ pada repositori ini supaya lebih mudah ditemukan orang lain.
