@@ -27,13 +27,13 @@ Dirancang mengikuti topik-topik umum ujian masuk pascasarjana teknik elektro. Ti
 
 | No | Modul | Isi utama | Buka |
 |:--:|---|---|:--:|
-| 01 | **Matematika 1** | Kalkulus, persamaan diferensial biasa, aljabar linear | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/19LcUj6tw70K1H3JS3f4NCTKIWN32WM0F/view?usp=sharing) |
-| 02 | **Matematika 3** | Fungsi kompleks, deret dan transformasi Fourier, transformasi Laplace | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/1tZYAQuf2xu8wliFk_x1AKGKOOH5ElEgE/view?usp=sharing) |
-| 03 | **Elektromagnetika 1** | Medan listrik statis, medan magnet statis, induksi elektromagnetik | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/1m0RC0GFVKIOsb_9kEwtuGZwkVybDj9Wk/view?usp=sharing) |
-| 04 | **Elektromagnetika 2** | Gerak partikel bermuatan, persamaan Maxwell, gelombang EM (termasuk simulasi FDTD 1D) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/1oR9nK3dd7a-752basNq0fkO5r3rEJ_zH/view?usp=sharing) |
-| 05 | **Rangkaian Listrik** | Rangkaian AC (fasor, daya, resonansi, trafo, tiga fasa) dan fenomena transien | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/1FRgvOhITqV0Sj8u0fLoNYOHYOwl3qGwd/view?usp=sharing) |
-| 06 | **Sifat Fisik Material** | Dasar mekanika kuantum dan dasar fisika zat padat | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/16CVO5CqcQoEm48haJEqH1F1CeIh8Ircw/view?usp=sharing) |
-| 07 | **Semikonduktor dan Device** | Pembawa muatan, sambungan pn dan dioda, BJT, MOSFET, optoelektronik | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/1iqzU1-4L7ABPk1yWMLd7Tcl5hD4Js2vc/view?usp=sharing) |
+| 01 | **Matematika 1** | Kalkulus, persamaan diferensial biasa, aljabar linear | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/19LcUj6tw70K1H3JS3f4NCTKIWN32WM0F) |
+| 02 | **Matematika 3** | Fungsi kompleks, deret dan transformasi Fourier, transformasi Laplace | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1tZYAQuf2xu8wliFk_x1AKGKOOH5ElEgE) |
+| 03 | **Elektromagnetika 1** | Medan listrik statis, medan magnet statis, induksi elektromagnetik | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1m0RC0GFVKIOsb_9kEwtuGZwkVybDj9Wk) |
+| 04 | **Elektromagnetika 2** | Gerak partikel bermuatan, persamaan Maxwell, gelombang EM (termasuk simulasi FDTD 1D) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1oR9nK3dd7a-752basNq0fkO5r3rEJ_zH) |
+| 05 | **Rangkaian Listrik** | Rangkaian AC (fasor, daya, resonansi, trafo, tiga fasa) dan fenomena transien | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1FRgvOhITqV0Sj8u0fLoNYOHYOwl3qGwd) |
+| 06 | **Sifat Fisik Material** | Dasar mekanika kuantum dan dasar fisika zat padat | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/16CVO5CqcQoEm48haJEqH1F1CeIh8Ircw) |
+| 07 | **Semikonduktor dan Device** | Pembawa muatan, sambungan pn dan dioda, BJT, MOSFET, optoelektronik | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1iqzU1-4L7ABPk1yWMLd7Tcl5hD4Js2vc) |
 
 ### 🧭 Urutan belajar yang disarankan
 
